@@ -1,0 +1,27 @@
+from datetime import datetime
+
+from django.db import models
+from django.contrib.auth.models import AbstractUser
+
+
+class UserProfile(AbstractUser):
+    name = models.CharField(max_length=30, null=True)
+    mobile = models.CharField(max_length=15)
+    email = models.EmailField(max_length=100, null=False)
+
+    def __str__(self):
+        return self.name
+
+
+class UserSubscribe(models.Model):
+    user = models.ForeignKey(UserProfile, related_name='current_user')
+    follower = models.ForeignKey(UserProfile, related_name='follower')
+
+
+class VerifyCode(models.Model):
+    code = models.CharField(max_length=10)
+    email = models.EmailField()
+    add_time = models.DateTimeField(default=datetime.now)
+
+    def __str__(self):
+        return self.code
