@@ -137,7 +137,7 @@ DATABASES = {
         'PASSWORD': 'root',
         'HOST': '/Applications/MAMP/tmp/mysql/mysql.sock',
         'PORT': '8889',
-        'OPTIONS': {'init_command': 'SET storage_engine=INNODB;'}
+        'OPTIONS': {'init_command': 'SET innodb_strict_mode=1'}
     }
 }
 

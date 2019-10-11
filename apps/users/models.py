@@ -14,14 +14,14 @@ class UserProfile(AbstractUser):
 
 
 class UserSubscribe(models.Model):
-    user = models.ForeignKey(UserProfile, related_name='current_user')
-    follower = models.ForeignKey(UserProfile, related_name='follower')
+    user = models.ForeignKey(UserProfile, related_name='current_user', on_delete=models.CASCADE)
+    subscribe = models.ForeignKey(UserProfile, related_name='subscribe', on_delete=models.CASCADE)
 
 
 class VerifyCode(models.Model):
     code = models.CharField(max_length=10)
     email = models.EmailField()
-    add_time = models.DateTimeField(default=datetime.now)
+    add_time = models.DateTimeField(auto_now_add=True)
 
     def __str__(self):
         return self.code

@@ -1,8 +1,10 @@
 from django.db import models
+from users.models import UserProfile
 
 
 # Create your models here.
 class Journey(models.Model):
+    user = models.ForeignKey(to=UserProfile, related_name="journeys", on_delete=models.CASCADE)
     category = models.CharField(null=False, max_length=50)
     cover = models.ImageField(upload_to="media/", null=True)
     created = models.DateTimeField(auto_now_add=True)
@@ -19,6 +21,6 @@ class Star(models.Model):
 class StarPhoto(models.Model):
     star = models.ForeignKey(to=Star, related_name="photos", on_delete=models.CASCADE)
     created = models.FloatField()
-    image = models.ImageField()
+    image = models.ImageField(upload_to="star_photo")
 
 

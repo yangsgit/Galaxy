@@ -1,19 +1,36 @@
-from django.shortcuts import render
-from rest_framework import mixins
-from rest_framework.pagination import PageNumberPagination
-from rest_framework import viewsets
-from django_filters.rest_framework import DjangoFilterBackend
-from rest_framework import filters
-from .models import Star, StarPhoto, Journey
+from .models import Star, Journey
 from .serializers import JourneySerializer, StarSerializer
-from rest_framework import generics
+from rest_framework.response import Response
+from rest_framework.views import APIView
+from rest_framework import status
 
 
-class StarListViewSet(generics.ListCreateAPIView):
-    queryset = Star.objects.all()
-    serializer_class = StarSerializer
+class StarList(APIView):
+    def get(self, request, journey_id):
+        stars = Star.objects.all()
+        serializer = StarSerializer(stars, many=True)
+        return Response(serializer.data)
+
+    def post(self, request, journey_id, format=None):
+        # journey = Journey.objects.all(pk=journey_id)
+        star_serializer = StarSerializer(data=request.data)
+        if star_serializer.is_valid():
+            star_serializer.save()
+            return Response(starSerializer.data, status=status.HTTP_201_CREATED)
+        return Response(starSerializer.errors, status=status.HTTP_400_BAD_REQUEST)
 
 
-class JourneyViewSet(generics.ListCreateAPIView, generics.RetrieveDestroyAPIView):
-    queryset = Journey.objects.all()
-    serializer_class = JourneySerializer
+class JourneyList(APIView):
+    def get(self, request, format=None):
+        journey = Journey.objects.filter(user=self.request.user)
+        serializer = JourneySerializer(journey, many=True)
+        return Response(serializer.data)
+
+    def post(self, request, format=None):
+        serializer = JourneySerializer(data=request.data)
+        if serializer.is_valid():
+            serializer.save()
+            return Response(serializer.data, status=status.HTTP_201_CREATED)
+        return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+
+
