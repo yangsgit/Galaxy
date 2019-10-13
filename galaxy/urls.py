@@ -23,5 +23,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include('journey.urls')),
     path('api-auth/', include('rest_framework.urls')),
-    url(r'^jwt_auth/', obtain_jwt_token),
+    # url(r'^jwt_auth/', obtain_jwt_token), convert jwt_auth to login
+    url(r'^login/', obtain_jwt_token)
+
 ]

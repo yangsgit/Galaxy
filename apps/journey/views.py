@@ -7,11 +7,11 @@ from rest_framework import permissions
 
 class StarList(APIView):
     def get(self, request, journey_id):
-        stars = Star.objects.all()
+        stars = Star.objects.filter(journey_id=journey_id)
         serializer = StarSerializer(stars, many=True)
         return Response(serializer.data)
 
-    def post(self, request, journey_id, format=None):
+    def post(self, request, format=None):
         # journey = Journey.objects.all(pk=journey_id)
         star_serializer = StarSerializer(data=request.data)
         if star_serializer.is_valid():
