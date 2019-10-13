@@ -16,8 +16,12 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 from django.urls import include
+from rest_framework_jwt.views import obtain_jwt_token
+from django.conf.urls import url
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', include('journey.urls'))
+    path('', include('journey.urls')),
+    path('api-auth/', include('rest_framework.urls')),
+    url(r'^jwt_auth/', obtain_jwt_token),
 ]

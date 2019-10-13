@@ -3,7 +3,7 @@ from .serializers import JourneySerializer, StarSerializer
 from rest_framework.response import Response
 from rest_framework.views import APIView
 from rest_framework import status
-
+from rest_framework import permissions
 
 class StarList(APIView):
     def get(self, request, journey_id):
@@ -21,8 +21,9 @@ class StarList(APIView):
 
 
 class JourneyList(APIView):
+    # permission_classes = [permissions.IsAuthenticatedOrReadOnly]
     def get(self, request, format=None):
-        journey = Journey.objects.filter(user=self.request.user)
+        journey = Journey.objects.filter(user=self.request.user.id)
         serializer = JourneySerializer(journey, many=True)
         return Response(serializer.data)
 
