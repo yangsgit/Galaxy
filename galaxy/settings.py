@@ -44,7 +44,8 @@ INSTALLED_APPS = [
     'rest_framework',
     'journey.apps.JourneyConfig',
     'users.apps.UserConfig',
-    'user_operation.apps.UserOperationConfig'
+    'user_operation.apps.UserOperationConfig',
+    'rest_framework.authtoken'
 ]
 
 MIDDLEWARE = [

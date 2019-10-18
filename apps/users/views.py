@@ -14,7 +14,7 @@ User = get_user_model()
 class CustomBackend(ModelBackend):
     def authenticate(self, request, username=None, password=None, **kwargs):
         try:
-            user = UserProfile.objects.get(Q(username=username) | Q(email=username))
+            user = UserProfile.objects.get(name=username)
             if user.check_password(password):
                 return user
         except Exception as e:
@@ -22,7 +22,7 @@ class CustomBackend(ModelBackend):
 
 
 class UserProfileView(APIView):
-    def create(self, request, *args, **kwargs):
+    def post(self, request, *args, **kwargs):
         serializer = UserProfileSerializer(data=request.data)
         serializer.is_valid(raise_exception=True)
         user = serializer.save()

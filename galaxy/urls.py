@@ -21,8 +21,9 @@ from django.conf.urls import url
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', include('journey.urls')),
+    path('journey', include('journey.urls')),
     path('api-auth/', include('rest_framework.urls')),
+    path('users/', include('users.urls')),
     # url(r'^jwt_auth/', obtain_jwt_token), convert jwt_auth to login
     url(r'^login/', obtain_jwt_token)
 
