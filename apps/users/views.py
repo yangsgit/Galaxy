@@ -14,20 +14,19 @@ User = get_user_model()
 class CustomBackend(ModelBackend):
     def authenticate(self, request, username=None, password=None, **kwargs):
         try:
-            user = UserProfile.objects.get(name=username)
+            user = UserProfile.objects.get(username=username)
             if user.check_password(password):
                 return user
         except Exception as e:
-            return None
+            return e
 
 
 class UserProfileView(APIView):
     def post(self, request, *args, **kwargs):
         serializer = UserProfileSerializer(data=request.data)
         serializer.is_valid(raise_exception=True)
-        user = serializer.save()
-
-        payload = jwt_payload_handler(user)
-        token = jwt_encode_handler(payload)
-
-        return Response(token, status=status.HTTP_201_CREATED)
+        user = serializer.create(serializer.validated_data)
+        user.set_password(serializer.validated_data['password'])
+        user.is_active = True
+        user.save()
+        return Response(status=status.HTTP_201_CREATED)

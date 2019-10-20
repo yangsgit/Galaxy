@@ -4,15 +4,18 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 from rest_framework import status
 from rest_framework import permissions
+from journey.permissions import IsOwnerOrReadOnly
+
 
 class StarList(APIView):
+    permissions = [IsOwnerOrReadOnly]
+
     def get(self, request, journey_id):
         stars = Star.objects.filter(journey_id=journey_id)
         serializer = StarSerializer(stars, many=True)
         return Response(serializer.data)
 
-    def post(self, request, format=None):
-        # journey = Journey.objects.all(pk=journey_id)
+    def post(self, request):
         star_serializer = StarSerializer(data=request.data)
         if star_serializer.is_valid():
             star_serializer.save()
@@ -21,13 +24,14 @@ class StarList(APIView):
 
 
 class JourneyList(APIView):
-    # permission_classes = [permissions.IsAuthenticatedOrReadOnly]
-    def get(self, request, format=None):
+    permissions = [IsOwnerOrReadOnly]
+
+    def get(self, request):
         journey = Journey.objects.filter(user=self.request.user.id)
         serializer = JourneySerializer(journey, many=True)
         return Response(serializer.data)
 
-    def post(self, request, format=None):
+    def post(self, request):
         serializer = JourneySerializer(data=request.data)
         if serializer.is_valid():
             serializer.save()
