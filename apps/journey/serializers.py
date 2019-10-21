@@ -1,11 +1,14 @@
 from rest_framework import serializers
 from journey.models import Journey, Star, StarPhoto
+from users.serializers import UserProfileSerializer
 
 
 class JourneySerializer(serializers.ModelSerializer):
+    user_id = serializers.IntegerField(read_only=True)
+
     class Meta:
         model = Journey
-        fields = "__all__"
+        fields = ['user_id', 'category', 'cover', 'name']
 
 
 class StarSerializer(serializers.ModelSerializer):
