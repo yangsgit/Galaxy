@@ -5,6 +5,8 @@ from rest_framework.views import APIView
 from rest_framework import status
 from rest_framework import permissions
 from journey.permissions import IsOwnerOrReadOnly
+from rest_framework.parsers import MultiPartParser, FormParser, JSONParser
+
 
 class StarList(APIView):
     permissions = [IsOwnerOrReadOnly]
@@ -18,23 +20,24 @@ class StarList(APIView):
         star_serializer = StarSerializer(data=request.data)
         if star_serializer.is_valid(raise_exception=True):
             star_serializer.save()
-            return Response(starSerializer.data, status=status.HTTP_201_CREATED)
-        return Response(starSerializer.errors, status=status.HTTP_400_BAD_REQUEST)
+            return Response(StarSerializer.data, status=status.HTTP_201_CREATED)
+        return Response(StarSerializer.errors, status=status.HTTP_400_BAD_REQUEST)
 
 
 class JourneyList(APIView):
     permission_classes = [IsOwnerOrReadOnly, permissions.IsAuthenticatedOrReadOnly]
+    parser_classes = [MultiPartParser, FormParser]
 
-    def get(self, request):
-        journey = Journey.objects.get(user_id=request.query_params['user_id'])
-        serializer = JourneySerializer(journey, many=True)
+    def get(self, request, user_id):
+        journeys = Journey.objects.filter(user_id=user_id)
+        serializer = JourneySerializer(journeys, many=True)
         return Response(serializer.data)
 
-    def post(self, request):
+    def post(self, request, *args, **kwargs):
+        print(request.content_type)
         serializer = JourneySerializer(data=request.data)
         if serializer.is_valid(raise_exception=True):
-            serializer.save()
+            serializer.create(serializer.validated_data)
             return Response(serializer.data, status=status.HTTP_201_CREATED)
         return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
-
 
