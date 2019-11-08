@@ -4,11 +4,11 @@ from users.models import UserProfile
 
 class Journey(models.Model):
     def user_directory_path(self, filename):
-        return 'media/'
+        return 'media/{0}/{1}'.format(self.user.id, filename)
 
     user = models.ForeignKey(to=UserProfile, related_name="journeys", on_delete=models.CASCADE)
     category = models.CharField(null=False, max_length=50)
-    cover = models.ImageField(upload_to='media/')
+    cover = models.ImageField(upload_to=user_directory_path)
     created = models.DateTimeField(auto_now_add=True)
     name = models.CharField(null=False, max_length=50)
 

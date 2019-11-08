@@ -2,16 +2,54 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="1f615c86-65f0-411b-b201-5017ed1609f5" name="Default" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/apps/journey/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/journey/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/apps/journey/serializers.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/journey/serializers.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/apps/journey/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/journey/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/apps/journey/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/journey/views.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/apps/users/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/apps/users/views.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/galaxy/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/galaxy/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/6/newyork.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/6/newyork_0q14hhV.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/6/newyork_1wDgmBe.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/6/newyork_6v1yx0s.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/6/newyork_9oYlYIP.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/6/newyork_VUohiX9.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/6/newyork_aVTBVet.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/6/newyork_jddUsJd.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/6/newyork_oLKujX5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/6/washington.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/6/washington_ZTZtDxQ.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/6/washington_bcISY2x.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/6/washington_irioDSt.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_0ZgAfEg.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_2cgW9Sp.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_2gDK5k2.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_45ORzhR.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_4OtvLbO.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_5aYR6kH.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_6fQOZvo.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_7QdNNDh.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_9aHp5tH.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_9ngTUnB.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_BGqn472.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_FgZ9DpV.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_GW8giJV.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_L7Po3zx.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_QmXpsgS.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_WAo7jgw.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_ZYIRvOa.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_b9HhT9U.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_i7oe82h.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_k65OP3j.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_nm1l4xs.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_oXV5yGS.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_ovP4i9D.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/journey_cover/7/newyork_sXUSpBd.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/media/journey_cover/7/newyork.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/media/journey_cover/7/newyork_VOLn0q8.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/media/journey_cover/7/newyork_efTVc88.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/media/journey_cover/7/newyork_gYv5t6F.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/media/journey_cover/7/newyork_qPh1mob.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/media/journey_cover/7_zXEw7xr" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/media/newyork.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/media/media_XuLNUKI" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/media/newyork.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/media/newyork_Q4cfxTO.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/media/newyork_hpBHHDM.jpg" beforeDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="TRACKING_ENABLED" value="true" />
@@ -54,7 +92,7 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="views.py" pinned="false" current-in-tab="true">
+      <file leaf-file-name="views.py" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/apps/journey/views.py">
           <provider selected="true" editor-type-id="text-editor">
             <state relative-caret-position="616">
@@ -66,11 +104,11 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="models.py" pinned="false" current-in-tab="false">
+      <file leaf-file-name="models.py" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/apps/journey/models.py">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="170">
-              <caret line="10" column="47" selection-start-line="10" selection-start-column="47" selection-end-line="10" selection-end-column="47" />
+            <state relative-caret-position="119">
+              <caret line="7" lean-forward="true" selection-start-line="7" selection-end-line="7" />
               <folding>
                 <element signature="e#0#28#0" expanded="true" />
               </folding>
@@ -93,7 +131,7 @@
       <file leaf-file-name="views.py" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/../mxshopVirtual/lib/python3.7/site-packages/rest_framework/views.py">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="169">
+            <state relative-caret-position="8058">
               <caret line="491" selection-start-line="491" selection-end-line="491" />
             </state>
           </provider>
@@ -159,8 +197,8 @@
     <packageJsonPaths />
   </component>
   <component name="ProjectFrameBounds">
-    <option name="x" value="1638" />
-    <option name="y" value="-152" />
+    <option name="x" value="1756" />
+    <option name="y" value="-257" />
     <option name="width" value="1440" />
     <option name="height" value="930" />
   </component>
@@ -172,7 +210,6 @@
       <foldersAlwaysOnTop value="true" />
     </navigator>
     <panes>
-      <pane id="Scope" />
       <pane id="ProjectPane">
         <subPane>
           <expand>
@@ -209,6 +246,7 @@
           <select />
         </subPane>
       </pane>
+      <pane id="Scope" />
     </panes>
   </component>
   <component name="PropertiesComponent">
@@ -285,24 +323,25 @@
     </todo-panel>
   </component>
   <component name="ToolWindowManager">
-    <frame x="1638" y="-152" width="1440" height="930" extended-state="0" />
+    <frame x="1894" y="-163" width="1440" height="930" extended-state="0" />
+    <editor active="true" />
     <layout>
       <window_info anchor="bottom" id="TODO" order="6" weight="0.077011496" />
       <window_info anchor="bottom" id="Event Log" order="7" side_tool="true" weight="0.3295964" />
       <window_info anchor="bottom" id="Database Changes" order="7" show_stripe_button="false" />
+      <window_info anchor="bottom" id="Run" order="2" weight="0.34827587" />
       <window_info anchor="bottom" id="Version Control" order="7" weight="0.32894737" />
       <window_info anchor="bottom" id="Python Console" order="7" weight="0.32894737" />
-      <window_info anchor="bottom" id="Run" order="2" weight="0.34827587" />
       <window_info anchor="bottom" id="Terminal" order="7" weight="0.3267544" />
-      <window_info content_ui="combo" id="Project" order="0" visible="true" weight="0.19456366" />
+      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.19742489" />
       <window_info anchor="right" id="R Packages" order="3" />
       <window_info anchor="bottom" id="Docker" order="7" show_stripe_button="false" />
       <window_info anchor="right" id="R Graphics" order="3" weight="0.3297568" />
       <window_info anchor="right" id="Database" order="3" weight="0.3296837" />
       <window_info anchor="right" id="SciView" order="3" />
       <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
-      <window_info id="Favorites" order="2" side_tool="true" />
       <window_info anchor="bottom" id="Debug" order="3" weight="0.34351146" />
+      <window_info id="Favorites" order="2" side_tool="true" />
       <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.24981631" />
       <window_info anchor="bottom" id="Inspection" order="5" weight="0.4" />
       <window_info anchor="right" id="Commander" order="0" weight="0.4" />
@@ -313,10 +352,11 @@
       <window_info anchor="right" id="Coverage" order="3" side_tool="true" />
     </layout>
     <layout-to-restore>
-      <window_info anchor="bottom" id="Version Control" order="8" />
       <window_info anchor="right" content_ui="combo" id="Hierarchy" order="3" weight="0.24981631" />
       <window_info anchor="bottom" id="Docker" order="7" show_stripe_button="false" />
       <window_info anchor="bottom" id="Inspection" order="5" weight="0.4" />
+      <window_info anchor="bottom" id="Cvs" order="4" weight="0.25" />
+      <window_info id="Favorites" order="2" side_tool="true" />
       <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.18012924" />
       <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
       <window_info anchor="right" id="Commander" order="1" weight="0.4" />
@@ -325,18 +365,17 @@
       <window_info anchor="right" id="R Graphics" order="4" />
       <window_info anchor="bottom" id="Run" order="2" visible="true" weight="0.18946189" />
       <window_info anchor="right" id="R Packages" order="5" />
-      <window_info anchor="bottom" id="Python Console" order="12" />
       <window_info anchor="bottom" id="Find" order="1" />
       <window_info anchor="bottom" id="Debug" order="3" weight="0.39978093" />
       <window_info anchor="bottom" id="Terminal" order="10" weight="0.328594" />
       <window_info anchor="bottom" id="Event Log" order="11" side_tool="true" />
       <window_info anchor="bottom" id="Database Changes" order="9" show_stripe_button="false" />
-      <window_info anchor="bottom" id="Cvs" order="4" weight="0.25" />
+      <window_info anchor="bottom" id="Version Control" order="8" />
       <window_info anchor="right" id="SciView" order="7" />
       <window_info anchor="bottom" id="Message" order="0" />
       <window_info anchor="right" id="Database" order="6" />
       <window_info anchor="right" id="Coverage" order="0" side_tool="true" />
-      <window_info id="Favorites" order="2" side_tool="true" />
+      <window_info anchor="bottom" id="Python Console" order="12" />
     </layout-to-restore>
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -547,12 +586,8 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/media/newyork_hpBHHDM.jpg">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/media/newyork_Q4cfxTO.jpg">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
+    <entry file="file://$PROJECT_DIR$/media/newyork_hpBHHDM.jpg" />
+    <entry file="file://$PROJECT_DIR$/media/newyork_Q4cfxTO.jpg" />
     <entry file="file://$PROJECT_DIR$/apps/journey/tests.py">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
@@ -564,13 +599,7 @@
       </provider>
     </entry>
     <entry file="file://$PROJECT_DIR$/apps/users/urls.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state>
-          <folding>
-            <element signature="e#0#28#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
+      <provider selected="true" editor-type-id="text-editor" />
     </entry>
     <entry file="file://$PROJECT_DIR$/../mxshopVirtual/lib/python3.7/site-packages/django/template/response.py">
       <provider selected="true" editor-type-id="text-editor">
@@ -606,9 +635,7 @@
     <entry file="file://$PROJECT_DIR$/media/newyork.jpg">
       <provider selected="true" editor-type-id="images" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/media/washington.jpg">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
+    <entry file="file://$PROJECT_DIR$/media/washington.jpg" />
     <entry file="file://$PROJECT_DIR$/../mxshopVirtual/lib/python3.7/site-packages/django/core/handlers/exception.py">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="323">
@@ -633,9 +660,7 @@
     <entry file="file://$PROJECT_DIR$/media/journey_cover/6/washington.jpg">
       <provider selected="true" editor-type-id="images" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/media/journey_cover/6/washington_bICHXTA.jpg">
-      <provider selected="true" editor-type-id="images" />
-    </entry>
+    <entry file="file://$PROJECT_DIR$/media/journey_cover/6/washington_bICHXTA.jpg" />
     <entry file="file://$PROJECT_DIR$/../mxshopVirtual/lib/python3.7/abc.py">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="160">
@@ -741,7 +766,7 @@
     </entry>
     <entry file="file://$PROJECT_DIR$/../mxshopVirtual/lib/python3.7/site-packages/rest_framework/views.py">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="169">
+        <state relative-caret-position="8058">
           <caret line="491" selection-start-line="491" selection-end-line="491" />
         </state>
       </provider>
@@ -766,22 +791,22 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/apps/journey/models.py">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="170">
-          <caret line="10" column="47" selection-start-line="10" selection-start-column="47" selection-end-line="10" selection-end-column="47" />
-          <folding>
-            <element signature="e#0#28#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/apps/journey/views.py">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="616">
           <caret line="39" selection-start-line="39" selection-end-line="39" />
           <folding>
             <element signature="e#0#33#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/apps/journey/models.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="119">
+          <caret line="7" lean-forward="true" selection-start-line="7" selection-end-line="7" />
+          <folding>
+            <element signature="e#0#28#0" expanded="true" />
           </folding>
         </state>
       </provider>
