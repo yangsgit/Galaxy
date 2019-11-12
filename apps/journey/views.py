@@ -10,6 +10,7 @@ from rest_framework.parsers import MultiPartParser, FormParser, JSONParser
 
 class StarList(APIView):
     permissions = [IsOwnerOrReadOnly]
+    parser_classes = [MultiPartParser, FormParser]
 
     def get(self, request, journey_id):
         stars = Star.objects.filter(journey_id=journey_id)
@@ -25,7 +26,7 @@ class StarList(APIView):
 
 
 class JourneyList(APIView):
-    permission_classes = [IsOwnerOrReadOnly, permissions.IsAuthenticatedOrReadOnly]
+    permission_classes = [IsOwnerOrReadOnly]
     parser_classes = [MultiPartParser, FormParser]
 
     def get(self, request, user_id):

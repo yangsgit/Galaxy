@@ -9,7 +9,7 @@ class JourneySerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Journey
-        fields = ['user', 'category', 'cover', 'name']
+        fields = '__all__'
 
 
 class StarSerializer(serializers.ModelSerializer):
