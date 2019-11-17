@@ -3,13 +3,12 @@ from .serializers import JourneySerializer, StarSerializer, StarPhotoSerializer
 from rest_framework.response import Response
 from rest_framework.views import APIView
 from rest_framework import status
-from rest_framework import permissions
-from journey.permissions import IsOwnerOrReadOnly
+from rest_framework.permissions import IsAuthenticatedOrReadOnly
 from rest_framework.parsers import MultiPartParser, FormParser, JSONParser
 
 
 class JourneyList(APIView):
-    permission_classes = [IsOwnerOrReadOnly]
+    permission_classes = [IsAuthenticatedOrReadOnly]
     parser_classes = [MultiPartParser, FormParser]
 
     def get(self, request, user_id):
@@ -26,7 +25,7 @@ class JourneyList(APIView):
 
 
 class StarList(APIView):
-    permission_classes = [IsOwnerOrReadOnly]
+    permission_classes = [IsAuthenticatedOrReadOnly]
     parser_classes = [MultiPartParser, FormParser]
 
     def get(self, request, journey_id):
@@ -36,6 +35,7 @@ class StarList(APIView):
 
     def post(self, request, **kwargs):
         star_serializer = StarSerializer(data=request.data)
+        self.check_object_permissions(request, star_serializer)
         if star_serializer.is_valid(raise_exception=True):
             star_serializer.save()
             return Response(star_serializer.data, status=status.HTTP_201_CREATED)
@@ -43,7 +43,7 @@ class StarList(APIView):
 
 
 class StarPhotoList(APIView):
-    permission_classes = [IsOwnerOrReadOnly]
+    permission_classes = [IsAuthenticatedOrReadOnly]
     parser_classes = [MultiPartParser, FormParser]
 
     def get(self, request, star_id):
