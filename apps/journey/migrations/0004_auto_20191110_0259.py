@@ -19,6 +19,6 @@ class Migration(migrations.Migration):
         migrations.AlterField(
             model_name='starphoto',
             name='image',
-            field=models.ImageField(upload_to=journey.models.StarPhoto.star_directory_path),
+            field=models.ImageField(upload_to=journey.models.StarPhoto.star_photo_path),
         ),
     ]

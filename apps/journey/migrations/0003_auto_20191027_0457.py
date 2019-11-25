@@ -14,6 +14,6 @@ class Migration(migrations.Migration):
         migrations.AlterField(
             model_name='journey',
             name='cover',
-            field=models.ImageField(upload_to=journey.models.Journey.user_directory_path),
+            field=models.ImageField(upload_to=journey.models.Journey.journey_cover_path),
         ),
     ]
