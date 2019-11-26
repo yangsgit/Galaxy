@@ -8,7 +8,7 @@ from rest_framework import status
 from django.db.models import Q
 from random import randint
 from datetime import datetime
-from utility import send_email
+from utility.send_email import send_email
 
 User = get_user_model()
 
@@ -49,17 +49,22 @@ class VerifyCodeView(APIView):
     """
     generate new verify code, send to user email
     """
+
     def get(self, request, recipient_email):
         code = randint(1000, 9999)
-        subject = """
-                  Thank you for registering Chastar, please use the following code to verify:
-                  ()
-                  """
-        send_email('Rgistration Code', subject.format(code), [recipient_email])
+        vc, created = VerifyCode.objects.get_or_create(email=recipient_email)
+        if vc:
+            vc.code = code
+            vc.save()
+        print(vc, created)
+        email_subject = """
+Dear user:
+        
+Thank you for registering Chastar, please use the following code to verify:
+{}
 
-        vs_obj = VerifyCode.objects.filter(email=email)
-        if vs_obj:
-            vs_obj.update(code=code)
-        vc = VerifyCode(code=code, email=recipient_email)
-        vc.save()
+Best regards,
+chastar Developer"""
+
+        send_email('Registration Code', email_subject.format(code), [recipient_email])
         return Response(code, status=status.HTTP_200_OK)

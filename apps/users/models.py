@@ -23,10 +23,6 @@ class UserSubscribe(models.Model):
 
 
 class VerifyCode(models.Model):
-    user = models.ForeignKey(to=UserProfile, on_delete=models.CASCADE)
     code = models.CharField(max_length=10)
-    email = models.EmailField(unique=True)
+    email = models.EmailField(unique=True, primary_key=True)
     add_time = models.DateTimeField(auto_now_add=True)
-
-    def __str__(self):
-        return self.code
